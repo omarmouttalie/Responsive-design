@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <style>
+        * {
+            font-family: Quicksand;
+        }
+
+        body {
+            margin-top: 120px;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: #0474C4;
+            height: 70px;
+            
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        
+        }
+
+        .links {
+            color: white;
+            font-size: 2rem;
+            text-decoration: none;
+            margin: 10px;
+            background-color: #253d60;
+            padding: 5px;
+            border-radius: 10px;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #bbeeff;
+            padding: 30px;
+            margin-bottom: 250px;
+        }
+
+        h2 {
+            font-size: 1.9rem;
+            color: #283156;
+        }
+
+        h3 {
+            color: #49547e;
+            font-size: 1.5rem;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+        
+        button {
+            color: #06457F;
+            background-color: #A8C4EC;
+            padding: 15px;
+            font-size: 1.5rem;
+            border: none;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all ease 0.5s;
+        }
+
+        button:hover {
+            color: #191e34;
+            background-color: #73a6ed;
+            transform: translateY(-7%);
+            padding: 15px 25px;
+            box-shadow: 0 10px 10px rgba(0, 0, 0, 0.144);
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .footer-item {
+            color: #191e34;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Responsive design */
+
+        @media screen and (max-width: 480px) {
+
+            .links {
+                font-size: 98%;
+            }
+
+            h2, h3 {
+                font-size: 98%;
+                
+            }
+
+            p {
+                font-size: 90%;
+            }
+
+            button {
+                font-size: 90%;
+            }
+
+            .footer-item {
+                font-size: 90%;
+            }
+        }
+
+        @media screen and (max-width: 300px) {
+            
+            nav {
+                display: flex;
+                flex-direction: column;
+            }
+
+            header {
+                height: 200px;
+            }
+
+            body {
+                margin-top: 230px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <a href="" class="links">Home</a>
+            <a href="" class="links">Contact</a>
+            <a href="" class="links">About</a>
+            <a href="" class="links">Pricing</a>
+        </nav>
+    </header>
+    <main>
+        <h2>I Help Agencies who want to build a professional websites get your Website now!</h2>
+        <h3>Helped 200+ clients</h3>
+        <p>3+ years on the domain hands-on neat and dynamic, appealing and creative Website/Webpages</p>
+        <button>Get Your Website Now →</button>
+    </main>
+    <footer>
+        <p class="footer-item">ALL RIGHTS RESERVED</p>
+        <p class="footer-item">2025</p>
+        <p class="footer-item">ASTROM©</p>
+    </footer>
+</body>
+</html>
